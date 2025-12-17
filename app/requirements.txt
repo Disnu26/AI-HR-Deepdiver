@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+alembic
+pydantic-settings
+sentence-transformers
+faiss-cpu
+langchain-community
+httpx
+python-multipart
+psycopg2-binary
+requests
+langchain
